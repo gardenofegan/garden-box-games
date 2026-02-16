@@ -1,0 +1,6 @@
+{
+    "$schema": "https://www.partykit.io/schema.json",
+    "name": "the-hub",
+    "main": "src/server/index.ts",
+    "port": 1999
+}
